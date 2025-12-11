@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tu Espacio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    
+    <div id="login" class="tarjeta">
+        <h1>Tu Espacio</h1>
+        
+        <input type="text" id="usuario" placeholder="Usuario">
+        
+        <input type="password" id="password" placeholder="Contraseña">
+        
+        <button onclick="iniciarSesion()">Iniciar sesión</button>
+    </div>
+
+    
+    <div id="inicio" class="tarjeta" style="display:none">
+        
+        <h1 id="mensaje">Bienvenido a tu espacio</h1>
+
+        <p>Aquí podrás agregar:</p>
+
+        <button disabled>Subir imagen</button>
+        <button disabled>Agregar video</button>
+        <button disabled>Escribir nota</button>
+
+        
+
+        <br>
+        <button onclick="cerrarSesion()">Cerrar sesión</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
